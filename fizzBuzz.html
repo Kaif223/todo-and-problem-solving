@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="todo.css">
+    <title>Fizz Buzz</title>
+</head>
+
+<body>
+    <h1>
+        Conditional Problem
+    </h1>
+    <script>
+
+        let numb = prompt('Write a number?',)
+        let n = 1;
+
+       for (; n <= numb; n++){
+        if(n%3 == 0 && n%5 == 0){
+            console.log("FizzBuzz");
+        }else if (n%3 == 0){
+            console.log("Fizz")
+        }else if(n%5 == 0){
+            console.log("Buzz")
+        }
+        if(n%3 == 0 || n%5 == 0) continue;
+        console.log(n)
+       }
+
+    </script>
+</body>
+
+</html>
+
+
+
+<!-- FizzBuzz (classic but teaches conditional logic)
+Write a function that takes a number n and loops from 1 to n.
+
+If the number is divisible by 3, print "Fizz"
+If divisible by 5, print "Buzz"
+If divisible by both 3 and 5, print "FizzBuzz"
+Otherwise print the number itself
+
+Example output for n = 15:
+1, 2, Fizz, 4, Buzz, Fizz, 7, 8, Fizz, Buzz, 11, Fizz, 13, 14, FizzBuzz -->

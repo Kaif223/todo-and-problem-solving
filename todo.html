@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="todo.css">
+    <title>list-items</title>
+</head>
+
+<body>
+    <section class="main-section">
+       <button id="themeToggle" class="theme-toggle">☀️</button>
+        <div class="inner-list-items">
+            <div class="top-button">
+                <input type="text" name="" id="searchBox"
+                 placeholder="search by title"
+                style="margin: 0;"
+                 >
+                  <select id="filterDropdown">
+                        <option value="all">All</option>
+                        <option value="completed">Check Items</option>
+                        <option value="pending">Uncheck Items</option>
+                    </select>
+                <button type="button" id="addBtn" class="cutom-btn blue">
+                    Add Items
+                </button>
+            </div>
+            <div class="pagination-section">
+                <div class="list-items" id="mainListDiv">
+                    <ul id="listItems">
+
+                    </ul>
+                </div>
+                <div class="pagination-wrapper">
+                    <p>
+                        Todos per page:
+                    </p>
+                    <select name="5" id="paginationDropdown">
+                        <option value="5">5</option>
+                        <option value="10">10</option>
+                        <option value="15">15</option>
+                    </select>
+                    <button id="preBtn">
+                        &#10094;
+                    </button>
+                    <button id="nextBtn">
+                        &#10095;
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <script src="listItems.js"></script>
+</body>
+
+</html>

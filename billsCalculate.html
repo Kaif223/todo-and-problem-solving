@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="todo.css">
+    <title>Bills Calculate</title>
+</head>
+
+<body>
+    <h1>
+        Bills Calculate
+    </h1>
+    <script>
+        let year = prompt('Enter your Utility bills unit:', '');
+
+        if (year <= 100) {
+            const valueMin = year * 2.5;
+            alert(valueMin);
+        } else if (year <= 200 && year > 100) {
+            let value = year;
+            firstValue = (value - 100) * 3.5;
+            secondValue = 100 * 2.5;
+            const result = firstValue + secondValue;
+            alert(result);
+        } else if (year <= 300 && year > 200) {
+            let value = year;
+            firstValue = (value - 200) * 4.5;
+            const result = firstValue + 250 + 350;
+            alert(result);
+        } else if (year <= 400 && year > 300) {
+            let value = year;
+            firstValue = (value - 300) * 5.5;
+            const result = firstValue + 250 + 350 + 450;
+            alert(result);
+        } else {
+           let value = year;
+            firstValue = (value - 400) * 8;
+            const result = firstValue + 250 + 350 + 450 + 550;
+            alert(result);
+        }
+    </script>
+</body>
+
+</html>
+
+
+
+<!-- 1-100       2.5
+
+101-200    3.5
+
+201-300   4.5
+
+301-400   5
+
+400-infinity    8
+
+in js make bill calculator -->
